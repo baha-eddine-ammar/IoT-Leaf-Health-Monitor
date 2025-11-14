@@ -14,6 +14,8 @@ An autonomous IoT robot for real-time monitoring and diagnosis of plant health u
 - **Wireless Communication:** Uses ESP32/Arduino for IoT connectivity.
 
 ---
+<img width="1901" height="972" alt="Screenshot 2025-11-14 192543" src="https://github.com/user-attachments/assets/6d32b1f2-09c8-4290-b89f-3bb027c4f439" />
+
 
 ## Technologies Used
 
