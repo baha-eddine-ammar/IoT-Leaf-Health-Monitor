@@ -1,70 +1,36 @@
-# Getting Started with Create React App
+# IoT Plant-Health Monitoring Robot with AI Diagnosis (2025)
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+An autonomous IoT robot for real-time monitoring and diagnosis of plant health using AI. This project integrates multiple sensors, a camera module, and AI image-classification to detect plant diseases while providing data visualization and alerts through a web dashboard.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## Features
 
-### `npm start`
+- **Autonomous Robot:** Navigates plant areas to collect sensor and image data.
+- **Sensor Monitoring:** Measures soil moisture, temperature, humidity, and light.
+- **AI Disease Detection:** Real-time camera module analyzes plant leaves using TensorFlow Lite image classification.
+- **Alerts & Notifications:** Automatic alerts when plant health parameters exceed thresholds.
+- **Web Dashboard:** Visualizes sensor data and disease detection results in real-time.
+- **Wireless Communication:** Uses ESP32/Arduino for IoT connectivity.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+---
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Technologies Used
 
-### `npm test`
+- **Frontend:** React (Web Dashboard)
+- **Backend / Control:** Python
+- **AI:** TensorFlow Lite for edge AI image classification
+- **Hardware:** ESP32 / Arduino, IoT Sensors (Soil moisture, Temperature, Humidity, Light)
+- **Communication:** Wi-Fi / Wireless IoT protocols
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+---![ESP32 Cam](https://github.com/user-attachments/assets/9d7e8ba9-3680-45f4-bb44-48f11d1d593f)
 
-### `npm run build`
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## Installation
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### 1. Clone the repository<img width="712" height="825" alt="Main" src="https://github.com/user-attachments/assets/2411b84a-c901-463b-9f92-bfc4f93306ca" />
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+```bash<img width="1901" height="972" alt="Screenshot 2025-11-14 192543" src="https://github.com/user-attachments/assets/3b655c09-3ab1-4aaa-b253-dc33106f1ab0" />
 
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+git clone https://github.com/yourusername/IoT-Leaf-Health-Monitor.git
+cd IoT-Leaf-Health-Monitor
